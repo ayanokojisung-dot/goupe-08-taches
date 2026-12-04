@@ -26,5 +26,9 @@ function ajouterTache() {
     champ.value = "";
     mettreAJourCompteur();
 }
-
+champ.addEventListener("keydown", function(event) {
+    if (event.key === "Enter") {
+        ajouterTache();
+    }
+});
 bouton.addEventListener("click", ajouterTache);
