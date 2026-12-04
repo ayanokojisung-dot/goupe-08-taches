@@ -1,4 +1,4 @@
-name: CI Liste de taches
+name: CI Liste de tâches
 
 on: [push, pull_request]
 
