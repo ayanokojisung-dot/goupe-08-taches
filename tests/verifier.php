@@ -12,6 +12,6 @@ if (strpos($html, 'id="btn-ajouter"') === false) exit(1);
 
 if (strpos($js, 'ajouterTache') === false) exit(1);
 
-echo "OK : structure et scripts verifies.\n - verifier.php:15";
+echo "OK : structure et scripts verifies (Liste de tâches).\n - verifier.php:15";
 
 exit(0);
