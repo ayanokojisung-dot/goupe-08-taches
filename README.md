@@ -20,3 +20,5 @@ et de compter les tâches restantes.
 | M2 | CSS | style.css |
 | M3 | JavaScript | script.js |
 | M4 | Intégration | README.md |
+
+Tous ces rôles ont été effectués par Traoré Magnagana Samira. 
